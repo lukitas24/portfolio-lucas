@@ -3,8 +3,8 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://lukitas24.github.io",
-  "scripts": {
+  "homepage": "https://lukitas24.github.io/portfolio-lucas/", 
+ "scripts": {
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
